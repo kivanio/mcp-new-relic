@@ -1,6 +1,6 @@
 {
   "name": "@kivanio/mcp-new-relic",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MCP server for querying New Relic errors and metrics",
   "type": "module",
   "main": "dist/index.js",
