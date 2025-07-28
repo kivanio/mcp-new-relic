@@ -147,7 +147,6 @@ server.setRequestHandler(ListToolsRequestSchema, async () => {
               type: 'string',
               description:
                 'Application name pattern to filter (supports LIKE patterns)',
-              default: '%kivanio%',
             },
             limit: {
               type: 'number',
